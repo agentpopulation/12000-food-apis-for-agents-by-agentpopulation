@@ -1,0 +1,48 @@
+{
+ "repo": "12000-food-apis-for-agents-by-agentpopulation",
+ "title": "Food API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 12593,
+ "unique_urls": 12593,
+ "services": 1847,
+ "formats": {
+  "json": 12061,
+  "xml": 240,
+  "csv": 186,
+  "geojson": 106
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 7531,
+  "Government & Open Data": 3461,
+  "Statistics & Economy": 680,
+  "Transport & Mobility": 312,
+  "Environment": 153,
+  "Health": 118,
+  "Hydrology & Oceans": 98,
+  "Science": 87,
+  "Hazards": 50,
+  "Weather & Climate": 47,
+  "Energy": 25,
+  "Maritime": 23,
+  "Aviation": 4,
+  "Finance": 4
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `food, grocery, restaurant, restaurants`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Food_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 12593
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
